@@ -34,6 +34,6 @@
 ### ⚡ Quick Overview
 
 ```tech
-⚡ Assistant Software Engineer at Nucleus Software
-🎯 Specialization: Financial backend services (Java/Spring Boot) & LLM/RAG pipelines
-🔥 Solved 200+ Optimization & Data Structure problems across LeetCode & GeeksforGeeks
+Software Engineer at Nucleus Software
+Specialization: Financial backend services (Java/Spring Boot) & LLM/RAG pipelines
+Solved 200+ Optimization & Data Structure problems across LeetCode & GeeksforGeeks
